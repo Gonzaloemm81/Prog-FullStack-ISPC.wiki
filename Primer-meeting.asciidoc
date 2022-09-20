@@ -1,0 +1,23 @@
+# Primer meeting (Sprint 0)
+
+**Fecha:** 19/07/2022
+
+Se dan los primeros pasos donde se define de manera general la visión del proyecto. 
+Mediante el intercambio de diferentes propuestas e ideas, se logra también generar 11 commits relacionados a historia de usuario, los cuales se enumeran brevemente a continuación:
+
+
+### 1_ Historia de usuario, como usuario:
+*    Seguimiento de envió.
+*    Calcular costo de envió. 
+*    Conocer sucursal mas cercana.
+*    Conocer punto de entrega.
+*    Tiempo aproximado de envió.
+*    Conocer información de contacto de la empresa.
+*    Disponer de un sistema de devolución, ante posibles daños durante el envió.
+
+
+### 2_ Historia de usuario; como empleado administrativo:
+*       Ingresar a la app datos de nuevos envíos.
+*       Registrar llegada y salida de paquetes de la sucursal.
+*       Definir desde la app horarios de atención de la sucursal.
+*       Registrar entrega de paquetes y finalización del proceso.
