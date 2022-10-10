@@ -1,4 +1,4 @@
-*Primer meeting del sprint 1*
+*** *Primer meeting del sprint 1*
 10/10/2022
 
 Se dividen las tareas a realizar del sprint 1, en 4 grupos.
