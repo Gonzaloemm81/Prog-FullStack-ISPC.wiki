@@ -1,0 +1,18 @@
+*Primer meeting del sprint 1*
+10/10/2022
+
+Se dividen las tareas a realizar del sprint 1, en 4 grupos.
+A continuación se detallan los miembros y actividades según equipos definidos:
+
+*** *Grupo 1* (Gonzalo y Brian)
+        Modelado de DB. DER, Modelo Relacional. 
+        Abstracción y Modularización en MVC
+
+*** *Grupo 2* (Lucia, Emiliano y Cristian)
+         Maquetación HTML, diseño general de la pagina.
+
+*** *Grupo 3* (Pablo, Daniel y Leonel)
+        Semántica y estilos CSS, Responsive y Links.
+
+*** *Grupo 4* (Diego y Marcos)
+        BOOTSTRAP.
