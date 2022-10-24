@@ -1,6 +1,7 @@
 # Planning Meeting Sprint 2
 
-_Fecha 24/10/2022
+_Fecha 24/10/2022_
+
 Se comenzó realizando la Restrospective sobre el primer Sprint anterior. 
 Haciendo una revisión de lo logrado y los pendientes que quedaron por realizar. 
 Los cuales fueron:
