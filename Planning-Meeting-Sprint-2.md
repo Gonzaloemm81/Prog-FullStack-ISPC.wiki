@@ -10,8 +10,9 @@ Los cuales fueron:
 
 
 Planteamos requerimientos del nuevo Sprint:
-Búsqueda del Hosting a utilizar
-Asignación de nuevas tareas:
+
+1. Búsqueda del Hosting a utilizar.
+2. Asignación de nuevas tareas:
 * -Diagramas de clases: Gonzalo - Cristian
 * -Funcionalidad con JavaScript en formularios: Lucia - Pablo - Emiliano 
 * -Consultas: (Insert - Select - Update - JOIN): Emiliano - Leonel - Lucia - Cristian
